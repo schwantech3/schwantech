@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCHWAN TECH 3.0 | Official Launch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="video-background">
+        <video autoplay muted loop id="bg-video">
+            <source src="/back.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+    </div>
+
+    <div class="top-logos">
+        <img src="/L-LOGO.png" alt="L Logo" class="logo logo-left">
+        <img src="/R-LOGO.png" alt="R Logo" class="logo logo-right">
+    </div>
+
+    <main class="launch-container">
+        <div class="content-box">
+            <h1 class="main-title">SCHWAN TECH 3.0</h1>
+
+            <div id="initial-state" class="state-container active">
+                <button id="launch-btn" class="glow-button">SCHWANTECH COMMENCES</button>
+            </div>
+
+            <div id="timer-state" class="state-container">
+                <div class="timer-wrapper">
+                    <div id="timer-display" class="timer-numbers">24 : 00 : 00</div>
+                    <p class="subtitle">INNOVATIVE GATEWAY OPEN AND SPARK THE BEGINNING</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
